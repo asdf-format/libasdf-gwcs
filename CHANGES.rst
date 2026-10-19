@@ -1,3 +1,18 @@
+libasdf-gwcs 0.2.1 (2026-10-19)
+===============================
+
+Bugfix
+------
+
+- Fixed bugs in parsing of the fitswcs_imaging transform:
+  - crval/crpix/cdelt/pc array data was not read properly if their arrays were
+  in compressed blocks, or not host endianness, etc.
+  - Structurally invalid data in certain cases (e.g. wrong array
+  dimensionality) warned about in the logs, but did not return an error status,
+  resulting in misleading deserialization success. (`#fitswcs-imaging
+  <https://github.com/asdf-format/libasdf-gwcs/issues/fitswcs-imaging>`_)
+
+
 libasdf-gwcs 0.2.0 (2026-10-09)
 ===============================
 
