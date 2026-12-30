@@ -13,9 +13,9 @@
 
 #include <stdlib.h>
 
-#include <asdf/core/time.h>
 #include <asdf/extension_util.h>
 #include <asdf/log.h>
+#include <asdf/time/time.h>
 #include <asdf/value.h>
 
 #include "../gwcs.h"

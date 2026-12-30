@@ -14,7 +14,7 @@
 #ifndef ASDF_GWCS_COORDINATES_FK_H
 #define ASDF_GWCS_COORDINATES_FK_H
 
-#include <asdf/core/time.h>
+#include <asdf/time/time.h>
 #include <asdf/gwcs/coordinates/baseframe.h>
 #include <asdf/util.h>
 
