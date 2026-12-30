@@ -10,8 +10,8 @@
  */
 #pragma once
 
-#include <asdf/core/time.h>
 #include <asdf/file.h>
+#include <asdf/time/time.h>
 #include <asdf/value.h>
 
 

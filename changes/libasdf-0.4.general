@@ -1,0 +1,2 @@
+Compatibility with libasdf 0.4's headers, and makes libasdf 0.4 the minimum
+required version.
