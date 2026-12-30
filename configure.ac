@@ -258,7 +258,11 @@ AC_SUBST([AST_LIBS])
 dnl --- End AST configure -----------------------------------------------------
 
 # Dependencies 2
-PKG_CHECK_MODULES([LIBASDF], [libasdf])
+# Minimum libasdf version; also used in libasdf-gwcs.pc.  Keep in sync with
+# CMakeLists.txt.
+LIBASDF_MIN_VERSION=0.4.0
+AC_SUBST([LIBASDF_MIN_VERSION])
+PKG_CHECK_MODULES([LIBASDF], [libasdf >= $LIBASDF_MIN_VERSION])
 dnl Workaround for https://github.com/pantoniou/libfyaml/pull/275 leaking
 dnl through libasdf's Requires: libfyaml into LIBASDF_LIBS
 LIBASDF_LIBS=$(printf '%s\n' "$LIBASDF_LIBS" | sed 's/none required//g')

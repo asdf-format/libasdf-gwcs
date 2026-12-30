@@ -6,6 +6,6 @@ includedir=@includedir@
 Name: libasdf-gwcs
 Description: GWCS extension plugin for libasdf
 Version: @PACKAGE_VERSION@
-Requires: libasdf
+Requires: libasdf >= @LIBASDF_MIN_VERSION@
 Libs: -L${libdir} -lasdf-gwcs
 Cflags: -I${includedir}
