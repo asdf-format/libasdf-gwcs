@@ -51,7 +51,10 @@ add_compile_definitions(HAVE_CONFIG_H)
 add_compile_definitions(ASDF_LOG_ENABLED)
 
 # Find libasdf via pkg-config
-pkg_check_modules(LIBASDF libasdf REQUIRED)
+# Minimum libasdf version; also used in libasdf-gwcs.pc.  Keep in sync with
+# configure.ac.
+set(LIBASDF_MIN_VERSION 0.4.0)
+pkg_check_modules(LIBASDF REQUIRED "libasdf>=${LIBASDF_MIN_VERSION}")
 
 # POSIX threads.  Used to guard the ownership-transfer window in
 # asdf_gwcs_eval_copy; without them the library still builds and works
