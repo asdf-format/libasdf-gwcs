@@ -166,7 +166,7 @@ ast_sentinel=third_party/ast/Makefile.am
 AS_IF([test "x$with_ast" != "xno"], [
   dnl Absent AST sources in a git checkout only mean the submodule has not
   dnl been initialized yet
-  AS_IF([test ! -f "$srcdir/$ast_sentinel" && test -d "$srcdir/.git"],
+  AS_IF([test ! -f "$srcdir/$ast_sentinel" && test -e "$srcdir/.git"],
     [AC_MSG_NOTICE([Initializing third_party/ast submodule...])
      AS_IF([(cd "$srcdir" && git submodule update --init third_party/ast)],
        [],

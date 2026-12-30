@@ -7,7 +7,7 @@
 # Errors if the sentinel is absent and we are not in a git checkout.
 AC_DEFUN([AX_SUBMODULE_INIT], [
     AS_IF([test ! -e "$srcdir/m4_default([$2], [$1/.git])"],
-        [AS_IF([test -d "$srcdir/.git"],
+        [AS_IF([test -e "$srcdir/.git"],
             [AC_MSG_NOTICE([Initializing submodule $1...])
              AS_IF([(cd "$srcdir" && git submodule update --init "$1")],
                  [],

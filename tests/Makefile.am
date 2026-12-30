@@ -8,7 +8,7 @@ munit_submodule = $(munit_dir)/.git
 munit_cflags = -std=gnu11 -I$(top_srcdir)/tests
 
 $(munit_submodule):
-	@if test -d $(top_srcdir)/.git; then \
+	@if test -e $(top_srcdir)/.git; then \
 	    echo "Initializing submodule tests/munit ..."; \
 	    git submodule update --init tests/munit; \
 	else \
